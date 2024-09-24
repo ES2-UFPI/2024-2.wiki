@@ -6,14 +6,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 1 - (https://github.com/ES2-UFPI/LibroRete)
+#### Nome da equipe: MMYL e uma soluções
+#### Líder: Laila Teixeira Lopes - [lailatl](https://github.com/lailatl)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Guilherme Mancini De Sousa Barroso - [mancinidsb](https://github.com/mancinidsb)
+* Laila Teixeira Lopes- [lailatl](https://github.com/lailatl)
+* Maria Eduarda Mendes Leite - [3-du4rd4](https://github.com/3-du4rd4)
+* Ygor Francisco de Carvalho Morais - [ygormorais7](https://github.com/ygormorais7)
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
