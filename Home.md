@@ -15,7 +15,6 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Maria Eduarda Mendes Leite - [3-du4rd4](https://github.com/3-du4rd4)
 * Ygor Francisco de Carvalho Morais - [ygormorais7](https://github.com/ygormorais7)
 
-
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
@@ -25,18 +24,17 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
-
-## EQUIPE X - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 3 - (https://github.com/ES2-UFPI/DiabeticHealth)
+#### Nome da equipe: TDP Solutions and Technologies
+#### Líder: Guilberth - [GuilberthBruno](https://github.com/GuilberthBruno)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Benjamim de Pinho Sabino - [ben-sabino](https://github.com/ben-sabino)
+* Caio Burton Alves Alencar Pereira - [CaioBurton](https://github.com/CaioBurton)
+* Guilberth de Sousa Bruno  - [GuilberthBruno](https://github.com/GuilberthBruno)
+* Paulo Henrique Rodrigues de Araújo - [PauloHenriqueRod](https://github.com/PauloHenriqueRod)
 
 
-## EQUIPE X - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -57,7 +55,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Iury Francisco de Menezes Manicoba Filho - [iuryFilho](https://github.com/iuryFilho)
 
 
-## EQUIPE X - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
