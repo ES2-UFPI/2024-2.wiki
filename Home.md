@@ -46,14 +46,15 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE X - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 5 - (https://github.com/ES2-UFPI/Healthway)
+#### Nome da equipe: Life in Bits
+#### Líder: Lucas Herlon - [lucasherlon](https://github.com/lucasherlon)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Lucas Herlon dos Santos Moreira Cunha - [lucasherlon](https://github.com/lucasherlon)
+* Davi do Nascimento Santos - [Davi Nascimento](https://github.com/Davi-Nascimento-Santos)
+* Kauã Marques do Nascimento - [Keyone123](https://github.com/Keyone123)
+* Lemuel Cavalcante Lopes - [lemu6](https://github.com/lemu6)
+* Iury Francisco de Menezes Manicoba Filho - [iuryFilho](https://github.com/iuryFilho)
 
 
 ## EQUIPE X - (https://github.com/ES2-UFPI/XXXXXX)
