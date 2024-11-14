@@ -15,14 +15,15 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Maria Eduarda Mendes Leite - [3-du4rd4](https://github.com/3-du4rd4)
 * Ygor Francisco de Carvalho Morais - [ygormorais7](https://github.com/ygormorais7)
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 2 - (https://github.com/ES2-UFPI/Remedius)
+#### Nome da equipe: Remedius
+#### Líder: Raffael Ferreira Fernandes - [raffaelfernandes](https://github.com/raffaelfernandes)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Averianaldo Oscar da Cruz Junior - [AveiaPodre](https://github.com/AveiaPodre)
+* Carlos Daniel Portela Soares da Silva Rocha - [@carlos-dani-dev](https://github.com/carlos-dani-dev)
+* Émery Freitas Moriconi - [@emerymoriconi](https://github.com/emerymoriconi)
+* Luís Enilton Luz Oliveira - [@LuisEnilton](https://github.com/LuisEnilton)
+* Raffael Ferreira Fernandes - [@raffaelfernandes](https://github.com/raffaelfernandes)
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/DiabeticHealth)
 #### Nome da equipe: TDP Solutions and Technologies
