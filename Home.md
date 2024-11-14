@@ -40,9 +40,9 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Líder: Delphino - [dlpaf](https://github.com/XXXX)
 #### Membros:
 * Delphino Luciani de Paula Araujo Filho - [dlpaf](https://github.com/dlpaf)
-* Raimundo Nonato Gomes Neto - [matheus21098](https://github.com/rngneto)
-* Victor Matheus Bezerra Lima - [VivalJose](https://github.com/Matheus21098)
-* VIVAL Jose Seixas De Castro Filho - [rngneto](https://github.com/VivalJose)
+* Raimundo Nonato Gomes Neto - [rngnet](https://github.com/rngneto)
+* Victor Matheus Bezerra Lima - [matheus21098](https://github.com/Matheus21098)
+* VIVAL Jose Seixas De Castro Filho - [VivalJose](https://github.com/VivalJose)
 
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/Healthway)
