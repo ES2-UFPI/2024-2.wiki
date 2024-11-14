@@ -8,7 +8,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 1 - (https://github.com/ES2-UFPI/LibroRete)
 #### Nome da equipe: MMYL e uma soluções
-#### Líder: Laila Teixeira Lopes - [lailatl](https://github.com/lailatl)
+#### Líder: Guilherme Mancini De Sousa Barroso - [mancinidsb](https://github.com/mancinidsb)
 #### Membros:
 * Guilherme Mancini De Sousa Barroso - [mancinidsb](https://github.com/mancinidsb)
 * Laila Teixeira Lopes- [lailatl](https://github.com/lailatl)
