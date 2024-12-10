@@ -47,7 +47,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/Healthway)
 #### Nome da equipe: Life in Bits
-#### Líder: Lucas Herlon - [lucasherlon](https://github.com/lucasherlon)
+#### Líder: Iury Filho - [IuryFilho](https://github.com/IuryFilho)
 #### Membros:
 * Lucas Herlon dos Santos Moreira Cunha - [lucasherlon](https://github.com/lucasherlon)
 * Davi do Nascimento Santos - [Davi Nascimento](https://github.com/Davi-Nascimento-Santos)
