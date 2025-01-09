@@ -17,7 +17,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/Remedius)
 #### Nome da equipe: Remedius
-#### Líder: Carlos Daniel Portela Soares da Silva Rocha - [@carlos-dani-dev](https://github.com/carlos-dani-dev)
+#### Líder: Luís Enilton Luz Oliveira - [@LuisEnilton](https://github.com/LuisEnilton)
 #### Membros:
 * Averianaldo Oscar da Cruz Junior - [AveiaPodre](https://github.com/AveiaPodre)
 * Carlos Daniel Portela Soares da Silva Rocha - [@carlos-dani-dev](https://github.com/carlos-dani-dev)
