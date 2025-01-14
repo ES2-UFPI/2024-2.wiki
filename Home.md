@@ -27,7 +27,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/DiabeticHealth)
 #### Nome da equipe: TDP Solutions and Technologies
-#### Líder: Benjamim - [ben-sabino](https://github.com/ben-sabino)
+#### Líder: Caio - [ben-sabino](https://github.com/CaioBurton)
 #### Membros:
 * Benjamim de Pinho Sabino - [ben-sabino](https://github.com/ben-sabino)
 * Caio Burton Alves Alencar Pereira - [CaioBurton](https://github.com/CaioBurton)
